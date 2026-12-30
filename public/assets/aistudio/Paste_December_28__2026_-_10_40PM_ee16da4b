@@ -1,0 +1,240 @@
+[Heard] Jarvis close this browser
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=followup)
+[DEBUG] Active window: Window(name='Keys | Settings | OpenRouter - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1772264, process_id=22936)
+[DEBUG] Windows: [Window(name='pc_agent - File Explorer', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=2, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=3999526, process_id=22936), Window(name='pc_agent - File Explorer', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.89 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 37.7s (vision=True, tools=0, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis close this tab open router
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): close this tab open router
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis open CapCut
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): open CapCut
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis second type jo hai na Chrome ka usko close kar do
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): second type jo hai na Chrome ka usko close kar do
+[TTS] ElevenLabs Key #2 OK
+[Heard] call bro so what are you doing right now kya kar rahe ho mujhe thoda sa Nind Nahin a rahi hai yaar Kuchh To Karo Aisa Jiske Mein So Jao
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.63 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 38.9s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis new project Karke Yahan per jo hai na file ko import karo ek photo ko
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.33 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Heard] stop service
+[Interrupt] Killed running windows-use agent process immediately.
+[Interrupt] Stopped cleanly — ready for next command, Sir.
+[Timer] Done in 32.1s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] CapCut Mein new project create Karke use per jo hai na import kar de photo
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.43 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 34.2s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis CapCut per new project create karo use per photo update karo import karo
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.42 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 30.6s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis CapCut close kar do main so raha hun
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.36 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 30.4s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] are yaar FIR Se Dekhne Kitna error a raha hai use per open build and video website se and video neutron 3.5 super 120 billion / 12 billian image to text kar sakta hai
+[Ignored — say "Jarvis" first or click HUD]
+[TTS] ElevenLabs Key #2 OK
+[Heard] kya kar rahe ho
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] Jarvis tum kya kar rahe ho
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=460238, process_id=17620)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='nemotron-3.5-super-vl-120b-a12b Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459500, process_id=17620)]
+[DEBUG] [Desktop] Desktop State capture took 1.29 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 47.9s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] Justin Browser
+[Ignored — say "Jarvis" first or click HUD]
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> C:\jvenv\Scripts\python.exe C:\Users\NISHANANDANI\Downloads\pc_agent\jarvis_desktop.py
+[Mic] Ready — patient listening (pause=2.2s, max=35s)
+[Heard] hey Jarvis open Youtube Aur vahan per Bhakti song play karo
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): open Youtube Aur vahan per Bhakti song play karo
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[TTS] ElevenLabs Key #2 OK
+[Heard] he Mahaveer karo Kalyan play karo
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='karo - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459500, process_id=17620)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Downloads - File Explorer', is_browser=False, depth=2, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1641100, process_id=31536), Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=12, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=460238, process_id=17620), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.79 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#1/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#2/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#3/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#4/5).
+[Timer] Done in 37.4s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] 1000 yah jo hai Mahaveer karo Kalyan song hai na isko play kar dena YouTube per Jo Teesra hai photos
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] 2020 scroll karna open
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] Jarvis scroll karna Youtube ko
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='karo - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459500, process_id=17620)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Downloads - File Explorer', is_browser=False, depth=2, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1641100, process_id=31536), Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=12, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=460238, process_id=17620), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.55 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#1/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#2/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#3/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#4/5).
+[Timer] Done in 33.9s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis he Mahaveer karo Kalyan song hai na usko play karo YouTube per Jo dikh raha hai
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): he Mahaveer karo Kalyan song hai na usko play karo YouTube per Jo dikh raha hai
+[TTS] ElevenLabs Key #2 OK
+[Heard] yah Jo first wala Katte ke sath banae real wala Jo image hai vah video hai na usko play karo
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=followup)
+[DEBUG] Active window: Window(name='YouTube per Jo dikh raha hai - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459500, process_id=17620)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Downloads - File Explorer', is_browser=False, depth=2, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1641100, process_id=31536), Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=12, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=460238, process_id=17620), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.73 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#1/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#2/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#3/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#4/5).
+[Timer] Done in 33.7s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] Punjabi CapCut open karo
+[Heard] 2020 MS Word se start karo
+[Router] FAST CHAT (no screen capture, memory=24 msgs)
+[TTS] ElevenLabs Key #2 OK
+[Heard] MS Word open karo
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='YouTube per Jo dikh raha hai - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459500, process_id=17620)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Downloads - File Explorer', is_browser=False, depth=2, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1641100, process_id=31536), Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=12, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=460238, process_id=17620), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.69 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#1/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#2/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#3/5).
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl-120b-a12b.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - content safety screening is temporarily unavailable
+[DIAG] Provider 503/empty error (#4/5).
+[Timer] Done in 34.5s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK

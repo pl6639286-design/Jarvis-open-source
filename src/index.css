@@ -1,0 +1,172 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-cyan-glow: #4bd6ff;
+  --color-amber-flare: #f09d58;
+  --color-ice-white: #e8f7ff;
+  --color-slate-teal: #122b38;
+  --color-obsidian-void: #060b10;
+
+  --font-display: "Exo 2", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Rajdhani", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --hud-glow-strength: 0.72;
+  --hud-accent: #4bd6ff;
+  --hud-flare: #f09d58;
+  --hud-text: #e8f7ff;
+  --hud-teal: #122b38;
+  --hud-void: #060b10;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--hud-void);
+    color: var(--hud-text);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: var(--hud-void);
+  }
+
+  pre,
+  code {
+    font-variant-ligatures: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-hud {
+  font-family: var(--font-sans);
+}
+
+/* Fine technical schematic grid background */
+.hud-schematic-grid {
+  background-color: #060b10;
+  background-image:
+    radial-gradient(ellipse 65% 42% at 50% 10%, rgba(75, 214, 255, 0.11), transparent 68%),
+    radial-gradient(ellipse 40% 28% at 82% 84%, rgba(240, 157, 88, 0.06), transparent 62%),
+    linear-gradient(to right, rgba(75, 214, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(75, 214, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to right, rgba(75, 214, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(75, 214, 255, 0.018) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+}
+
+/* Frosted glass holographic surface optimized for smooth 60Hz compositing */
+.hud-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(16, 40, 54, 0.9) 0%,
+    rgba(7, 17, 26, 0.94) 55%,
+    rgba(6, 11, 16, 0.96) 100%
+  );
+  border: 1px solid rgba(75, 214, 255, 0.28);
+  box-shadow:
+    inset 0 1px 0 rgba(232, 247, 255, 0.16),
+    inset 0 -1px 0 rgba(75, 214, 255, 0.08),
+    0 22px 54px rgba(0, 0, 0, 0.65),
+    0 0 calc(26px * var(--hud-glow-strength)) rgba(75, 214, 255, calc(0.16 * var(--hud-glow-strength)));
+  transform: translateZ(0);
+}
+
+.hud-menu-glass {
+  background: linear-gradient(
+    160deg,
+    rgba(13, 33, 46, 0.97) 0%,
+    rgba(6, 12, 18, 0.98) 100%
+  );
+  border: 1px solid rgba(75, 214, 255, 0.34);
+  box-shadow:
+    inset 0 1px 0 rgba(232, 247, 255, 0.16),
+    0 18px 42px rgba(0, 0, 0, 0.72),
+    0 0 calc(18px * var(--hud-glow-strength)) rgba(75, 214, 255, calc(0.2 * var(--hud-glow-strength)));
+  transform: translateZ(0);
+}
+
+.hud-card {
+  background: linear-gradient(
+    160deg,
+    rgba(18, 43, 56, 0.5) 0%,
+    rgba(7, 16, 24, 0.72) 100%
+  );
+  border: 1px solid rgba(75, 214, 255, 0.18);
+  box-shadow:
+    inset 0 1px 0 rgba(232, 247, 255, 0.09),
+    0 8px 24px rgba(0, 0, 0, 0.34);
+  transform: translateZ(0);
+}
+
+.hud-card-amber {
+  background: linear-gradient(
+    160deg,
+    rgba(38, 28, 18, 0.54) 0%,
+    rgba(10, 14, 20, 0.74) 100%
+  );
+  border: 1px solid rgba(240, 157, 88, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(240, 157, 88, 0.18),
+    0 8px 24px rgba(0, 0, 0, 0.34);
+  transform: translateZ(0);
+}
+
+.hud-pill-glow {
+  background: linear-gradient(180deg, rgba(14, 34, 46, 0.94) 0%, rgba(6, 11, 16, 0.97) 100%);
+  border: 1px solid rgba(75, 214, 255, 0.4);
+  box-shadow:
+    inset 0 1px 0 rgba(232, 247, 255, 0.2),
+    0 12px 34px rgba(0, 0, 0, 0.65),
+    0 0 calc(22px * var(--hud-glow-strength)) rgba(75, 214, 255, calc(0.24 * var(--hud-glow-strength)));
+  transform: translateZ(0);
+}
+
+.hud-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.hud-scroll::-webkit-scrollbar-track {
+  background: rgba(6, 11, 16, 0.35);
+}
+
+.hud-scroll::-webkit-scrollbar-thumb {
+  background: rgba(75, 214, 255, 0.28);
+  border-radius: 9999px;
+}
+
+.hud-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(75, 214, 255, 0.48);
+}
+
+@keyframes jarvis-bar {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.jarvis-wave-bar {
+  transform-origin: center;
+  will-change: transform;
+  animation: jarvis-bar 960ms cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jarvis-wave-bar {
+    animation: none;
+    transform: scaleY(0.52);
+  }
+}

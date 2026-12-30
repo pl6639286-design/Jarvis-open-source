@@ -1,0 +1,399 @@
+[TTS] ElevenLabs Key #2 OK
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> C:\jvenv\Scripts\python.exe C:\Users\NISHANANDANI\Downloads\pc_agent\jarvis_desktop.py
+[Mic] Ready — patient listening (pause=2.2s, max=35s)
+[Heard] hello hello
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] Sab Kuchh badhiya apna batao kahan se ho aap Himachal Pradesh bahut acche Do Dost Hai Himachal se
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] game mein milakar
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] to aap kya karte ho vaise kya padhaai kar rahe ho bachelor of arts commerce commerce
+[Ignored — say "Jarvis" first or click HUD]
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[Heard] aur batao Prithvi is ok
+[Ignored — say "Jarvis" first or click HUD]
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)]
+[DEBUG] [Desktop] Desktop State capture took 0.54 seconds
+[ERROR] [Agent] 🚨 Error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[DIAG] Google Gemini server busy (503 #1) — yeh aapke code ka bug nahi, temporary server load hai.
+[ERROR] Failed to get response from google for gemini-3.5-flash-lite.
+Retrying...(1/3)
+[INFO] [Agent] 🧠 Thinking: Opening YouTube with a search query for bhakti songs using PowerShell Start-Process as specified in the quick launch hints.
+[INFO] [Agent] 🛠️ Tool Call: Shell(command=Start-Process 'https://youtube.com/results?search_query=bhakti+song')
+[INFO] [Agent] 📃 Tool Result: Response: #< CLIXML
+
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>
+Status Code: 0
+[DEBUG] Active window: Window(name='Untitled - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.97 seconds
+[INFO] [Agent] 🧠 Thinking: Waiting for YouTube to load the search results page fully.
+[INFO] [Agent] 🛠️ Tool Call: Wait(duration=3)
+[INFO] [Agent] 📃 Tool Result: Waited for 3 seconds.
+[DEBUG] Active window: Window(name='(3) bhakti song - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 1.10 seconds
+[INFO] [Agent] 🧠 Thinking: Clicking on the first bhakti song search result to play it.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[1175, 487], clicks=1)
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (1175,487).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.48 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube page has been opened and the bhakti song is playing. I am now delivering the final response to the user via done_tool, adhering to all instructions including addressing the user as 'Sir' in Hinglish.
+[INFO] [Agent] 📜 Final Answer: Ji Sir, YouTube par bhakti song chala diya hai!
+[Timer] Done in 42.2s (vision=True, tools=3, loops=0, 503=1, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[TTS] ElevenLabs Key #2 OK
+[Heard] hello hello
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] my name is lie what is your name
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] ok what do you do Leela come on stage and talk to I think you don't have a time
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] hello India nice to meet you to
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] talk to Krishna is my friend
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] hey Jarvis open YouTube here and play any bhakti song
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='NVIDIA AI API Options - Google Gemini - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)]
+[DEBUG] [Desktop] Desktop State capture took 0.68 seconds
+[Heard] what are you doing
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] 42
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] hey Jarvis close this tab
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=followup)
+[DEBUG] Active window: Window(name='(3) 1 hour Nonstop मेरे तन में भी राम मेरे मन में भी राम | Ram Naam Jap | Powerful Ram Bhajan - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[Heard] hey Jarvis stop
+[Interrupt] Killed running windows-use agent process immediately.
+[Interrupt] Stopped cleanly — ready for next command, Sir.
+[Timer] Done in 11.2s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis close this window
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=followup)
+[DEBUG] Active window: Window(name='(3) 1 hour Nonstop मेरे तन में भी राम मेरे मन में भी राम | Ram Naam Jap | Powerful Ram Bhajan - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.66 seconds
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='J.A.R.V.I.S. HUD', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=550, top=50, right=1370, bottom=516, width=820, height=466), handle=2163882, process_id=14628)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Nemotron 3 Nano Omni (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=7209908, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='Models API Reference - List, Filter, and Sort AI Models on OpenRouter - Google Chrome', is_browser=True, depth=12, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=5047996, process_id=32988), Window(name='pc_agent - File Explorer', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='(3) 1 hour Nonstop मेरे तन में भी राम मेरे मन में भी राम | Ram Naam Jap | Powerful Ram Bhajan - YouTube - Google Chrome', is_browser=True, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=854254, process_id=32988)]
+[DEBUG] [Desktop] Desktop State capture took 0.60 seconds
+[Heard] Activa DP
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] was sleeping
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] hey Jarvis close hole Chrome
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): close hole Chrome
+[TTS] ElevenLabs Key #2 OK
+[Heard] Charbi se kam kar Chrome Khol aur use per YouTube per jo hai na Bhakti song play kar de
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=5, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='pc_agent - File Explorer', is_browser=False, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.54 seconds
+[Heard] hey Jarvis open Chrome
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=5, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='pc_agent - File Explorer', is_browser=False, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.48 seconds
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[Heard] Hawa Chali gai
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] hey Jarvis Chrome per WhatsApp search karna open Chrome use karna bhai Boss
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=5, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='pc_agent - File Explorer', is_browser=False, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.36 seconds
+[Heard] Mujhe To Baat Kyon nahin kiya
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='J.A.R.V.I.S. HUD', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=550, top=50, right=1370, bottom=516, width=820, height=466), handle=2163882, process_id=14628)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=1, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='pc_agent - File Explorer', is_browser=False, depth=12, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.55 seconds
+[Heard] bolane ke liye Banaya vah marva Hogi batao
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='anikoto.cz - Brave', is_browser=False, depth=5, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=13566648, process_id=31536), Window(name='pc_agent - File Explorer', is_browser=False, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1967826, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.51 seconds
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+[Timer] Done in 608.0s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[Heard] kyon
+[Ignored — say "Jarvis" first or click HUD]
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[Heard] time nahin le raha hai kya Kuchh Bhi work karne mein Kabhi To bahut fastly kar dete maine bola tha tab band karo bahut fast kar diya yaar Chrome open time le raha hai Aisa Kyon Ho Raha Hai batao Ek kam karo jitne bhi API Dena Sare abhi remove kar do bus usmein open router ka API Chhod Kar open kar do
+[Ignored — say "Jarvis" first or click HUD]
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[Heard] delete Maro WhatsApp number
+[Ignored — say "Jarvis" first or click HUD]
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+[Timer] Done in 615.8s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+[Timer] Done in 596.1s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+[Timer] Done in 602.3s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+[Timer] Done in 601.0s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+Error in focus callback: (-2147220991, 'An event was unable to invoke any of the subscribers', (None, None, None, 0, None))
+[Timer] Done in 597.8s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+Error in focus callback: (-2147220991, 'An event was unable to invoke any of the subscribers', (None, None, None, 0, None))
+[Timer] Done in 593.9s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ERROR] [Agent] 🚨 Error: 'NoneType' object is not subscriptable
+[ERROR] Failed to get response from open_router for nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: 'NoneType' object is not subscriptable
+Error in focus callback: (-2147220991, 'An event was unable to invoke any of the subscribers', (None, None, None, 0, None))
+Error in focus callback: (-2147220991, 'An event was unable to invoke any of the subscribers', (None, None, None, 0, None))
+[Timer] Done in 598.2s (vision=True, tools=0, loops=0, 503=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[TTS] ElevenLabs Key #2 OK
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> C:\jvenv\Scripts\python.exe C:\Users\NISHANANDANI\Downloads\pc_agent\jarvis_desktop.py
+[Mic] Ready — patient listening (pause=2.2s, max=35s)
+[Heard] hey Jarvis open YouTube
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): open YouTube
+[TTS] ElevenLabs Key #2 OK
+[Heard] YouTube search box mein search karna hi Phir Hera Pheri movie
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): YouTube search box mein search karna hi Phir Hera Pheri movie
+[TTS] ElevenLabs Key #2 OK
+[Heard] ok yah Jo pahla wala dusra wala Jo dikh raha hai na fir Hera Feri movie usko play kar do
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=followup)
+[DEBUG] Active window: Window(name='(3) box mein search karna hi Phir Hera Pheri movie - YouTube - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=3999526, process_id=22936)
+[DEBUG] Windows: [Window(name='pc_agent - File Explorer', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=2, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='Nemotron 3.5 Super VL (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1772264, process_id=22936)]
+[DEBUG] [Desktop] Desktop State capture took 1.31 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[Heard] hey Jarvis movie play kar do yah Jo dikh raha hai
+[Interrupt] Killed running windows-use agent process immediately.
+[Timer] Done in 41.6s (vision=True, tools=0, loops=0, 429=False)
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='(3) box mein search karna hi Phir Hera Pheri movie - YouTube - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=3999526, process_id=22936)
+[DEBUG] Windows: [Window(name='pc_agent - File Explorer', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=2, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=13, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='Nemotron 3.5 Super VL (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1772264, process_id=22936)]
+[DEBUG] [Desktop] Desktop State capture took 1.46 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 46.2s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[TTS] ElevenLabs Key #2 OK
+[Heard] Jarvis Phir Hera Pheri Phir Hera Pheri movie hai na usko play kar de do
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=followup)
+[DEBUG] Active window: Window(name='(3) box mein search karna hi Phir Hera Pheri movie - YouTube - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=3999526, process_id=22936)
+[DEBUG] Windows: [Window(name='pc_agent - File Explorer', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=2, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='Nemotron 3.5 Super VL (free) - API Pricing & Benchmarks | OpenRouter - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1772264, process_id=22936)]
+[DEBUG] [Desktop] Desktop State capture took 0.91 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[Interrupt] Killed running windows-use agent process immediately.
+[Timer] Done in 33.8s (vision=True, tools=0, loops=0, 429=False)
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> C:\jvenv\Scripts\python.exe C:\Users\NISHANANDANI\Downloads\pc_agent\jarvis_desktop.py
+[Mic] Ready — patient listening (pause=2.2s, max=35s)
+[Heard] close this time
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] close this Chrome browser
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] Jarvis close this browser
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=followup)
+[DEBUG] Active window: Window(name='Keys | Settings | OpenRouter - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1772264, process_id=22936)
+[DEBUG] Windows: [Window(name='pc_agent - File Explorer', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=2, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=7, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=3999526, process_id=22936), Window(name='pc_agent - File Explorer', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536), Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=1444448, process_id=8004)]
+[DEBUG] [Desktop] Desktop State capture took 0.89 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 37.7s (vision=True, tools=0, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis close this tab open router
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): close this tab open router
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis open CapCut
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): open CapCut
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis second type jo hai na Chrome ka usko close kar do
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): second type jo hai na Chrome ka usko close kar do
+[TTS] ElevenLabs Key #2 OK
+[Heard] call bro so what are you doing right now kya kar rahe ho mujhe thoda sa Nind Nahin a rahi hai yaar Kuchh To Karo Aisa Jiske Mein So Jao
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004)
+[DEBUG] Windows: [Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.63 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 38.9s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis new project Karke Yahan per jo hai na file ko import karo ek photo ko
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.33 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Heard] stop service
+[Interrupt] Killed running windows-use agent process immediately.
+[Interrupt] Stopped cleanly — ready for next command, Sir.
+[Timer] Done in 32.1s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] CapCut Mein new project create Karke use per jo hai na import kar de photo
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.43 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 34.2s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis CapCut per new project create karo use per photo update karo import karo
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.42 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 30.6s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK
+[Heard] hey Jarvis CapCut close kar do main so raha hun
+[Router] PC AGENT (UI-tree text + PNG screenshot, ctx=none)
+[DEBUG] Active window: Window(name='CapCut', is_browser=False, depth=0, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=255, top=41, right=1665, bottom=981, width=1410, height=940), handle=10028468, process_id=24776)
+[DEBUG] Windows: [Window(name='jarvis_desktop.py - pc_agent - Visual Studio Code', is_browser=False, depth=0, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1444448, process_id=8004), Window(name='pc_agent - File Explorer', is_browser=False, depth=4, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=9242246, process_id=31536), Window(name='anikoto.cz - Brave', is_browser=False, depth=8, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2754952, process_id=22504), Window(name='pc_agent - File Explorer', is_browser=False, depth=17, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=459612, process_id=31536)]
+[DEBUG] [Desktop] Desktop State capture took 0.36 seconds
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(1/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+Retrying...(2/3)
+[ERROR] [Agent] 🚨 Error: Error code: 503 - Provider returned error
+[ERROR] Failed to get response from openai for nvidia/nemotron-3.5-super-vl:free.
+All 3 attempts exhausted.
+[ERROR] [Agent] 🚨 Error: Agent failed after exhausting retries: Error code: 503 - Provider returned error
+[Timer] Done in 30.4s (vision=True, tools=0, loops=0, 429=False)
+[TTS] ElevenLabs Key #2 OK

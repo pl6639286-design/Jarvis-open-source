@@ -1,0 +1,206 @@
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> C:\jvenv\Scripts\python.exe C:\Users\NISHANANDANI\Downloads\pc_agent\jarvis_desktop.py
+[Mic] Ready — patient listening (pause=2.2s, max=35s)
+[STT] NVIDIA Parakeet timeout/error (HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Max retries exceeded with url: /v1/audio/transcriptions (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)')))) — Google en-IN chalu.
+[Heard] Jarvis open YouTube in Chrome open YouTube in Chrome
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): open YouTube in Chrome open YouTube in Chrome
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (34 chars)
+[Heard] Jarvis is YouTube per search box Mein Hindu Hindi song Chalana
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): is YouTube per search box Mein Hindu Hindi song Chalana
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (78 chars)
+[Heard] Jarvis YouTube search kar and usmein jo hai na Hindu song search kar
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)
+[DEBUG] Active window: Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 1.14 seconds
+[INFO] [Agent] 🧠 Thinking: Chrome is already open with Google AI Studio. I need to navigate to YouTube first. I'll click on the address bar to focus it, then type youtube.com.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[826, 79])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (826,79).
+[DEBUG] Active window: Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424)
+[DEBUG] Windows: [Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.43 seconds
+[INFO] [Agent] 🧠 Thinking: Chrome is open but VS Code is in focus. I need to switch to Chrome first, then navigate to YouTube to search for Hindu songs.
+[INFO] [Agent] 🛠️ Tool Call: App(mode=switch, name=Jarvis Dynamic Island | Google AI Studio - Google Chrome)
+[INFO] [Agent] 📃 Tool Result: Switched to Jarvis Dynamic Island | Google Ai Studio - Google Chrome window.
+[DEBUG] Active window: Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.98 seconds
+[INFO] [Agent] 🧠 Thinking: Chrome is in focus showing Google AI Studio. I need to navigate to YouTube to search for Hindu songs. I'll click the address bar to focus it so I can type youtube.com.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[826, 79])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (826,79).
+[DEBUG] Active window: Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 1.05 seconds
+[INFO] [Agent] 🧠 Thinking: Address bar is focused and ready for input. I'll type youtube.com and press Enter to navigate to YouTube.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[841, 79], text=youtube.com, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed youtube.com at (841,79).
+[DEBUG] Active window: Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 1.02 seconds
+[INFO] [Agent] 🧠 Thinking: The address bar has old URL text mixed in. I need to clear it completely and type youtube.com to navigate to YouTube.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[889, 79], text=youtube.com, clear=True, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed youtube.com at (889,79).
+[DEBUG] Active window: Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 1.07 seconds
+[INFO] [Agent] 🧠 Thinking: Address bar is focused but contains messy mixed URL text. I need to clear it completely and type youtube.com to navigate to YouTube for searching Hindu songs.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[889, 79], text=youtube.com, clear=True, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed youtube.com at (889,79).
+[DEBUG] Active window: Window(name='Jarvis Dynamic Island | Google AI Studio - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 1.32 seconds
+[INFO] [Agent] 🧠 Thinking: The address bar is focused and empty. I need to type youtube.com and press Enter to navigate to YouTube where I can search for Hindu songs.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[833, 79])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (833,79).
+[DEBUG] Active window: Window(name='New Tab - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.29 seconds
+[INFO] [Agent] 🧠 Thinking: Address bar is focused and empty. I'll type youtube.com and press Enter to navigate to YouTube where I can search for Hindu songs.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[833, 79], text=youtube.com, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed youtube.com at (833,79).
+[DEBUG] Active window: Window(name='New Tab - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.29 seconds
+[INFO] [Agent] 🧠 Thinking: The address bar has youtube.com typed and autocomplete suggestions are showing. I need to press Enter to navigate to YouTube.
+[INFO] [Agent] 🛠️ Tool Call: Shortcut(shortcut=enter)
+[INFO] [Agent] 📃 Tool Result: Pressed enter.
+[DEBUG] Active window: Window(name='New Tab - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.27 seconds
+[INFO] [Agent] 🧠 Thinking: There's already a YouTube tab open in Chrome (visible in the tab bar). I'll click on the YouTube tab to switch to YouTube directly, then search for Hindu songs.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[493, 26])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (493,26).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.55 seconds
+[INFO] [Agent] 🧠 Thinking: YouTube is open and in focus. I can see the search bar at coordinates (914, 132). I need to click on the search bar to focus it, then type "Hindu song" and press Enter to search.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[914, 132])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (914,132).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.41 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube search bar is focused and expanded (has_focused: 1). I'll type "Hindu song" and press Enter to search for Hindu songs on YouTube.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[913, 132], text=Hindu song, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed Hindu song at (913,132).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.51 seconds
+[INFO] [Agent] 🧠 Thinking: The task has been completed. YouTube is open and the search for "Hindu song" has been executed. The search bar was focused, text was entered, and Enter was pressed to submit the search.
+[INFO] [Agent] 📜 Final Answer: Sir, YouTube par "Hindu song" search kar diya gaya hai. Search results load ho rahe hain.
+[Timer] Done in 92.3s (vision=False, tools=12, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (89 chars)
+[Heard] Punjabi song Kalyani song dikh raha hai na usko play karna
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=followup)
+[Heard] Tumhen pata hai
+[Interrupt] Killed running windows-use agent process immediately.
+[Timer] Done in 6.1s (vision=False, tools=0, loops=0, 429=False)
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.45 seconds
+[INFO] [Agent] 🧠 Thinking: The user asked "Tumhen pata hai" which is an incomplete Hindi phrase meaning "Do you know?" — they haven't specified what they want to know. Since there's no specific desktop task to perform, I need to respond asking what they'd like to know, in one short Hinglish/English sentence addressing them as Sir.
+[INFO] [Agent] 📜 Final Answer: Sir, aap kya jaanna chahte hain? Please bataayein taaki main madad kar sakun.
+[Timer] Done in 34.6s (vision=False, tools=0, loops=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (96 chars)
+[Heard] usko play kar de
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=followup)
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.41 seconds
+[INFO] [Agent] 🧠 Thinking: The user wants me to play a video ("usko play kar de"). YouTube is already open in Chrome with several video links visible. I'll click on the Hanuman bhajan video link to play it.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[980, 579])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (980,579).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.25 seconds
+[INFO] [Agent] 🧠 Thinking: The user wants me to play the video ("usko play kar de"). YouTube is open in Chrome, and there's a Play button visible at coordinates (685, 543). I'll click the Play button to start the video.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[685, 543])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (685,543).
+[DEBUG] Active window: Window(name='(3) Hey Dukh Bhanjan | Powerful Hanuman Bhajan | मन को शांति देने वाला हनुमान भजन |Hanuman Chalisa Vibes - YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.83 seconds
+[INFO] [Agent] 🧠 Thinking: The user asked to play the video ("usko play kar de"). YouTube is open in Chrome showing the Hanuman bhajan video, and the tab indicates "Audio playing" — meaning the video is already playing. The task is complete.
+[INFO] [Agent] 📜 Final Answer: Sir, video play ho raha hai — Hanuman bhajan YouTube par chal raha hai. 🎵
+[Timer] Done in 27.0s (vision=False, tools=2, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (73 chars)
+[Heard] Jarvis Kalyani song Chalao Kalyani
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.48 seconds
+[STT] NVIDIA Parakeet timeout/error (HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Max retries exceeded with url: /v1/audio/transcriptions (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2427)')))) — Google en-IN chalu.
+[INFO] [Agent] 🧠 Thinking: YouTube is already open in Chrome. I need to search for "Kalyani song Chalao Kalyani" by clicking the search box and typing the query.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[914, 132], text=Kalyani song Chalao Kalyani, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed Kalyani song Chalao Kalyani at (914,132).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.44 seconds
+[INFO] [Agent] 🧠 Thinking: Waiting for the YouTube search results page to load after submitting the search query.
+[INFO] [Agent] 🛠️ Tool Call: Wait(duration=3)
+[INFO] [Agent] 📃 Tool Result: Waited for 3 seconds.
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.42 seconds
+[INFO] [Agent] 🧠 Thinking: The search results page is showing various Kalyani-related videos but I need to scroll down to find the specific "Chalao Kalyani" song. Let me scroll down to see more results.
+[INFO] [Agent] 🛠️ Tool Call: Scroll(loc=[500, 500], direction=down, wheel_times=5)
+[INFO] [Agent] 📃 Tool Result: Scrolled vertical down by 5 wheel times.
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.57 seconds
+[ERROR] [Agent] 🚨 Error: Loop detected: You have returned to a UI state you already visited. You may be cycling between states. Try a completely different approach instead of repeating the same steps.
+[DIAG] Loop #1 — UI change nahi hua (button nahi mila ya Admin app hai).
+[INFO] [Agent] 🧠 Thinking: I need to continue scrolling down the YouTube search results to find the specific "Chalao Kalyani" song. The current visible results don't show it yet.
+[INFO] [Agent] 🛠️ Tool Call: Scroll(loc=[500, 500], direction=down, wheel_times=5)
+[INFO] [Agent] 📃 Tool Result: Scrolled vertical down by 5 wheel times.
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.53 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube search results are showing but I don't see "Chalao Kalyani" specifically. I should click on the Music tab filter to narrow down results to music content which may help find the specific Kalyani song.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[261, 179])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (261,179).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=10, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.36 seconds
+[INFO] [Agent] 🧠 Thinking: The Music tab is now selected but I need to scroll down to see the music results and find the specific "Chalao Kalyani" song.
+[INFO] [Agent] 🛠️ Tool Call: Scroll(loc=[500, 500], direction=down, wheel_times=5)
+[INFO] [Agent] 📃 Tool Result: Scrolled vertical down by 5 wheel times.
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.58 seconds
+[ERROR] [Agent] 🚨 Error: Loop detected: You have repeated the same action 3 times — make sure it is actually making progress.
+[DIAG] Loop #2 — UI change nahi hua (button nahi mila ya Admin app hai).
+[Timer] Auto-stopped stuck loop in 52.6s (tools=6, loops=2)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (93 chars)
+[Heard] YouTube per Kalyani song search karo
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): YouTube per Kalyani song search karo
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (58 chars)
+[Heard] Punjabi open CapCut and create a new project over there
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] Jarvis CapCut open karo na
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): CapCut open karo na
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (34 chars)
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> 

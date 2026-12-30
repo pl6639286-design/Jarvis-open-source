@@ -1,0 +1,199 @@
+googleapis-common-protos 1.76.0 requires protobuf<8.0.0,>=6.33.5, but you have protobuf 4.25.9 which is incompatible.
+neonize 0.15.0 requires protobuf>=6.32.1, but you have protobuf 4.25.9 which is incompatible.
+opentelemetry-proto 1.46.2 requires protobuf<8.0,>=5.0, but you have protobuf 4.25.9 which is incompatible.
+pandas 3.1.2 requires numpy>=2.0.2; python_version < "3.14", but you have numpy 1.26.4 which is incompatible.
+Successfully installed absl-py-2.5.1 contourpy-1.3.3 cycler-0.12.1 flatbuffers-26.12.11 fonttools-4.69.1 jax-0.7.1 jaxlib-0.7.1 kiwisolver-1.5.1 matplotlib-3.11.2 mediapipe-0.10.21 ml_dtypes-0.5.4 numpy-1.26.4 opencv-contrib-python-4.11.0.86 opencv-python-4.11.0.86 opt_einsum-3.4.0 protobuf-4.25.9 pyparsing-3.3.4 scipy-1.17.1 sentencepiece-0.2.3 sounddevice-0.5.6
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> C:\jvenv\Scripts\python.exe C:\Users\NISHANANDANI\Downloads\pc_agent\jarvis_desktop.py
+[Mic] Ready — patient listening (pause=2.2s, max=35s)
+[Heard] open YouTube in Chrome and search over there
+[Ignored — say "Jarvis" first or click HUD]
+[Heard] Jarvis open Youtube Aur vahan per jo hai na Iron Man search karo
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): open Youtube Aur vahan per jo hai na Iron Man search karo
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (58 chars)
+[Heard] mein jo hai na Iron Man Jarvis search karo
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)
+[DEBUG] Active window: Window(name='(3) karo - YouTube - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='Downloads - File Explorer', is_browser=False, depth=3, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1443684, process_id=9432), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.81 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube tab is already open and displaying search results for "karo" — the address bar shows youtube.com/results?search_query=karo and video results like "karuna karo kasht haro" are visible. The task is already complete.
+[INFO] [Agent] 📜 Final Answer: Sir, "karo" ki search YouTube pe pehle se hi ho chuki hai — search results page dikh rahi hai.
+[Timer] Done in 22.1s (vision=False, tools=0, loops=0, 429=False)
+[DIAG] ZERO tool calls detected — blocked hallucinated success claim!
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (96 chars)
+[Heard] YouTube search box mein jo hai na Iron Man search karo
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): YouTube search box mein jo hai na Iron Man search karo
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (84 chars)
+[Heard] koi ek Iron Man ka video play kar dena
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=followup)
+[DEBUG] Active window: Window(name='(3) jo hai na Iron Man search karo - YouTube - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='Downloads - File Explorer', is_browser=False, depth=3, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1443684, process_id=9432), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.54 seconds
+[INFO] [Agent] 🧠 Thinking: Chrome is already open with YouTube showing Iron Man search results. I can see multiple Iron Man video links on the page. I need to click on one video link to play it, as the user requested.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[543, 833])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (543,833).
+[DEBUG] Active window: Window(name='(3) jo hai na Iron Man search karo - YouTube - Google Chrome', is_browser=True, depth=16, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=5, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='Downloads - File Explorer', is_browser=False, depth=12, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1443684, process_id=9432), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=18, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.39 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube page is still showing search results - no video is playing yet. I need to scroll down to find video results and click on one to play an Iron Man video.
+[INFO] [Agent] 🛠️ Tool Call: Scroll(loc=[543, 600], direction=down, wheel_times=5)
+[INFO] [Agent] 📃 Tool Result: Scrolled vertical down by 5 wheel times.
+[DEBUG] Active window: Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424)
+[DEBUG] Windows: [Window(name='Downloads - File Explorer', is_browser=False, depth=3, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1443684, process_id=9432), Window(name='(3) Iron man movie ka ye Sean jo tumne notice nahi kiya hoga - YouTube - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.36 seconds
+[INFO] [Agent] 🧠 Thinking: Visual Studio Code is currently in the foreground, but I need to switch to Chrome where the YouTube Iron Man search results are already open. I can see the Chrome window in the background list showing an Iron Man video.
+[INFO] [Agent] 🛠️ Tool Call: App(mode=switch, name=Iron man movie ka ye Sean jo tumne notice nahi kiya hoga - YouTube - Google Chrome)
+[INFO] [Agent] 📃 Tool Result: Switched to (3) Iron Man Movie Ka Ye Sean Jo Tumne Notice Nahi Kiya Hoga - Youtube - Google Chrome window.
+[DEBUG] Active window: Window(name='(3) Iron man movie ka ye Sean jo tumne notice nahi kiya hoga - YouTube - Google Chrome', is_browser=True, depth=11, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=262382, process_id=8176)
+[DEBUG] Windows: [Window(name='pc_agent - Visual Studio Code', is_browser=False, depth=1, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1574434, process_id=14424), Window(name='Downloads - File Explorer', is_browser=False, depth=3, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1443684, process_id=9432), Window(name='parakeet-1.1b-rnnt-multilingual-asr Model by NVIDIA | NVIDIA NIM - Google Chrome', is_browser=True, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=6030838, process_id=8176)]
+[DEBUG] [Desktop] Desktop State capture took 0.49 seconds
+[INFO] [Agent] 🧠 Thinking: The Iron Man video is already playing on YouTube in Chrome. The "Pause (k)" button is visible at coordinates (749, 195), which confirms the video is currently playing. The seek slider shows progress at 28.0%. The task is complete.
+[INFO] [Agent] 📜 Final Answer: Sir, Iron Man video YouTube par play ho raha hai. Video tab focus mein hai aur pause button visible hai, jo confirm karta hai ki video chal raha hai.
+[Timer] Done in 54.9s (vision=False, tools=3, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (149 chars)
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> 
+ *  History restored 
+
+PS C:\Users\NISHANANDANI\Downloads\pc_agent> C:\jvenv\Scripts\python.exe C:\Users\NISHANANDANI\Downloads\pc_agent\jarvis_desktop.py
+[Mic] Ready — patient listening (pause=2.2s, max=35s)
+[Heard] Jarvis open YouTube in Chrome and search Hindi song
+[Router] FAST LOCAL ACTION (0 API calls, 0 screenshots): open YouTube in Chrome and search Hindi song
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (64 chars)
+[Heard] Jarvis Ke Vaste song Chala dena
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)
+[DEBUG] Active window: Window(name='(3) Hindi song - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.48 seconds
+[INFO] [Agent] 🧠 Thinking: Chrome is already open with a YouTube tab. I need to search for "Ke Vaste" song. The address bar is visible at coords (850, 79). I'll click on it and type the search query.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[850, 79])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (850,79).
+[DEBUG] Active window: Window(name='(3) Hindi song - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.56 seconds
+[INFO] [Agent] 🧠 Thinking: The address bar is focused and ready for input. I need to search for "Ke Vaste song" on YouTube. I'll clear the existing URL and type the new search query, then press Enter to execute the search.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[866, 79], text=Ke Vaste song, clear=True, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed Ke Vaste song at (866,79).
+[DEBUG] Active window: Window(name='(3) Hindi song - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.46 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube search results page is loaded. I can see "Vaaste Song" listed as one of the results (element #56). "Ke Vaste" likely refers to "Vaaste" - a popular Hindi song by Dhvani Bhanushali and Tanishk Bagchi. I need to click on this song to play it, which is the final step to complete the user's request.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[1129, 788])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (1129,788).
+[DEBUG] Active window: Window(name='(3) YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.31 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube video page has loaded (URL shows youtube.com/watch?v=BBAyRBTfsOU). I can see a Play button at coords (685, 543) which indicates the video is ready but not yet playing. I need to click Play to actually start playing the "Ke Vaste" (Vaaste) song, completing the user's request.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[685, 543])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (685,543).
+[DEBUG] Active window: Window(name="(3) Vaaste Song: Dhvani Bhanushali, Tanishk Bagchi | Nikhil D'Souza | Bhushan Kumar | Radhika R, Vinay S - YouTube - Google Chrome", is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.53 seconds
+[INFO] [Agent] 🧠 Thinking: The task is complete. The Vaaste (Ke Vaste) song by Dhvani Bhanushali is now playing on YouTube. The Desktop State confirms: window title shows the Vaaste song video, tab indicates "Audio playing", and URL is youtube.com/watch?v=BBAyRBTfsOU. All requested steps have been completed — opened Chrome, searched, clicked the video, and pressed Play.
+[INFO] [Agent] 📜 Final Answer: Sir, "Vaaste" song by Dhvani Bhanushali ab play ho raha hai YouTube par. Task complete! 🎵
+[Timer] Done in 53.7s (vision=False, tools=4, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[Heard] in Jarvis Pass Ho Gaya usko play Karke Jana Wapas se admission skip kar dena
+[TTS] Deep Microsoft voice OK (89 chars)
+[Heard] Jarvis video Band Ho Gaya usko play kar de and fir se jo hai na RBI skip kar dena
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=followup)
+[DEBUG] Active window: Window(name="(3) Vaaste Song: Dhvani Bhanushali, Tanishk Bagchi | Nikhil D'Souza | Bhushan Kumar | Radhika R, Vinay S - YouTube - Google Chrome", is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.50 seconds
+[INFO] [Agent] 🧠 Thinking: Chrome is already open with a YouTube video playing. I need to search for "Band Ho Gaya" to play that video. The search box is visible on the YouTube page.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[904, 132])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (904,132).
+[DEBUG] Active window: Window(name="(3) Vaaste Song: Dhvani Bhanushali, Tanishk Bagchi | Nikhil D'Souza | Bhushan Kumar | Radhika R, Vinay S - YouTube - Google Chrome", is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.60 seconds
+[INFO] [Agent] 🧠 Thinking: The search box is focused. I need to type "Band Ho Gaya" to search for the video the user wants to play.
+[INFO] [Agent] 🛠️ Tool Call: Type(loc=[903, 132], text=Band Ho Gaya, press_enter=True)
+[INFO] [Agent] 📃 Tool Result: Typed Band Ho Gaya at (903,132).
+[DEBUG] Active window: Window(name="(3) Vaaste Song: Dhvani Bhanushali, Tanishk Bagchi | Nikhil D'Souza | Bhushan Kumar | Radhika R, Vinay S - YouTube - Google Chrome", is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.61 seconds
+[INFO] [Agent] 🧠 Thinking: The search term "Band Ho Gaya" has been typed into the YouTube search box and predictions are showing, but the page hasn't navigated to search results yet. I need to click the Search button or press Enter to execute the search.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[1159, 132])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (1159,132).
+[DEBUG] Active window: Window(name="(3) Vaaste Song: Dhvani Bhanushali, Tanishk Bagchi | Nikhil D'Souza | Bhushan Kumar | Radhika R, Vinay S - YouTube - Google Chrome", is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.71 seconds
+[Heard] 7969 incoming call
+[Ignored — say "Jarvis" first or click HUD]
+[INFO] [Agent] 🧠 Thinking: The search may still be loading or the results page hasn't fully rendered. I need to wait for the YouTube search results page to load before I can find and click on "Band Ho Gaya".
+[INFO] [Agent] 🛠️ Tool Call: Wait(duration=3)
+[INFO] [Agent] 📃 Tool Result: Waited for 3 seconds.
+[DEBUG] Active window: Window(name='(3) Hindi songBand Ho Gaya - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.51 seconds
+[Heard] hello
+[Ignored — say "Jarvis" first or click HUD]
+[INFO] [Agent] 🧠 Thinking: The YouTube search results page is now visible showing results for "Band Ho Gaya". I can see a link "Hindi song Band Ho Gaya" at coordinates (590,230). I need to click on this link to play the requested video.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[590, 230])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (590,230).
+[DEBUG] Active window: Window(name='(3) Hindi songBand Ho Gaya - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.54 seconds
+[INFO] [Agent] 🧠 Thinking: The YouTube video page for "Band Ho Gaya" is now loaded with the window title changed. I can see the Play button at (1721, 849) in the video player controls. I need to click Play to start the video, and then watch for any RBI ad that appears so I can skip it.
+[INFO] [Agent] 🛠️ Tool Call: Click(loc=[1721, 849])
+[INFO] [Agent] 📃 Tool Result: Single left clicked at (1721,849).
+[DEBUG] Active window: Window(name='(3) Hindi song Band Ho Gaya - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.66 seconds
+[INFO] [Agent] 🧠 Thinking: The video "Band Ho Gaya" is now playing on YouTube (confirmed by the Pause button visible at coordinates 1721,849). No RBI ad is currently showing with a skip button visible on screen. The task of playing the video is complete; if an RBI ad appears, the user would need to skip it when it shows up.
+[INFO] [Agent] 📜 Final Answer: Sir, "Band Ho Gaya" video YouTube par play ho raha hai. Abhi koi RBI ad nahi dikh raha hai skip karne ke liye — agar ad aaye toh skip button dikhne par skip kar dena.
+[Heard] Yahan tum kya kar rahi ho
+[Ignored — say "Jarvis" first or click HUD]
+[Timer] Done in 74.0s (vision=False, tools=6, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[TTS] Deep Microsoft voice OK (166 chars)
+[Heard] hello
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)
+[DEBUG] Active window: Window(name='(3) Hindi song Band Ho Gaya - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.64 seconds
+[INFO] [Agent] 🧠 Thinking: The user has said "hello" - a simple greeting. According to the rules, I must reply in 1 short Hinglish/English sentence addressing the user as 'Sir'. No desktop interaction is needed.
+[INFO] [Agent] 📜 Final Answer: Hello Sir! Kaise ho aap? Main aapki kaise madad kar sakta hoon?
+[Timer] Done in 14.8s (vision=False, tools=0, loops=0, 429=False)
+[ElevenLabs] Key #1 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Key #2 khatam/error (401) — next key try kar raha hoon...
+[ElevenLabs] Sabhi keys khatam/fail (next reply Key #1 se check hoga) — Deep Microsoft J.A.R.V.I.S. voice chalu!
+[Heard] are yaar thoda confuse ho ja raha hai bahut Achcha
+[TTS] Deep Microsoft voice OK (63 chars)
+[Heard] Maine Hata diya hai to voice Achcha Nahin Hai Nahin to voice record
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)
+[DEBUG] Active window: Window(name='(3) Hindi song Band Ho Gaya - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.46 seconds
+[INFO] [Agent] 🧠 Thinking: The user wants voice recording (Hinglish: "voice record"). The current foreground window is Chrome/YouTube. I need to open Windows' built-in voice recorder app (Sound Recorder in Windows 11) to fulfill the request.
+[INFO] [Agent] 🛠️ Tool Call: App(mode=launch, name=Sound Recorder)
+[INFO] [Agent] 📃 Tool Result: Sound Recorder launched.
+[DEBUG] Active window: Window(name='Sound Recorder', is_browser=False, depth=8, status=<Status.NORMAL: 'Normal'>, bounding_box=BoundingBox(left=100, top=0, right=718, bottom=650, width=618, height=650), handle=1182006, process_id=22172)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='(3) Hindi song Band Ho Gaya - YouTube - Google Chrome', is_browser=True, depth=9, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=15, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[DEBUG] [Desktop] Desktop State capture took 0.32 seconds
+[INFO] [Agent] 🧠 Thinking: Sound Recorder just launched; I need to wait for its UI to fully render so I can find the record button and start recording.
+[INFO] [Agent] 🛠️ Tool Call: Wait(duration=3)
+[INFO] [Agent] 📃 Tool Result: Waited for 3 seconds.
+[DEBUG] Active window: Window(name='(3) Hindi song Band Ho Gaya - YouTube - Google Chrome', is_browser=True, depth=8, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=1771590, process_id=27064)
+[DEBUG] Windows: [Window(name='Try NVIDIA NIM APIs - Google Chrome', is_browser=True, depth=3, status=<Status.MINIMIZED: 'Minimized'>, bounding_box=BoundingBox(left=0, top=0, right=0, bottom=0, width=0, height=0), handle=2557202, process_id=27064), Window(name='.env.example - pc_agent - Visual Studio Code', is_browser=False, depth=14, status=<Status.MAXIMIZED: 'Maximized'>, bounding_box=BoundingBox(left=-9, top=-9, right=1929, bottom=1029, width=1938, height=1038), handle=526426, process_id=29284)]
+[Heard] record Kyon on kar diya
+[Interrupt] Killed running windows-use agent process immediately.
+[Timer] Done in 24.6s (vision=False, tools=2, loops=0, 429=False)
+[Router] PC AGENT (UI-tree text ONLY, screenshot=OFF, ctx=none)

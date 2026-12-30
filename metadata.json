@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Dynamic Island",
+  "description": "Minimal wake-word voice assistant with Dynamic Island interface, floating widget, chat history, Gemini command reasoning, ElevenLabs voice support, and a local windows-use Python bridge.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
